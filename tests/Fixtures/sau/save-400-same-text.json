@@ -1,0 +1,5 @@
+{
+    "message": "Your response is the same as the current reply.",
+    "status": "error",
+    "errors": "Change the text before saving it again."
+}

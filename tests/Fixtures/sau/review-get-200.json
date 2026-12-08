@@ -1,0 +1,61 @@
+{
+    "data": {
+        "id": 9600017,
+        "external_review_id": "sbx_doordash_9600017",
+        "review_url": null,
+        "created_at": "2026-12-07T10:30:42+00:00",
+        "updated_at": "2026-12-07T10:30:42+00:00",
+        "deleted_at": null,
+        "source_platform": "doordash",
+        "review": {
+            "id": 9600017,
+            "reviewer": "Andre D.",
+            "rating": 1,
+            "message": "Order took over an hour, chowder cold, tacos missing.",
+            "review_date": "2026-12-07T09:30:42.195000Z"
+        },
+        "reviewsite": {
+            "id": 85,
+            "name": "DoorDash",
+            "link": "https://www.doordash.com",
+            "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/doordash.svg",
+            "review_site_color": "#FF3008",
+            "auth_type": "default",
+            "collection_supported": true,
+            "posting_enabled": true
+        },
+        "store": {
+            "id": 985007,
+            "name": "Taco Town - Main",
+            "slug": "taco-town-main",
+            "address": "100 Congress Ave, Austin, TX"
+        },
+        "store_reviewsite": {
+            "id": 986009,
+            "url": "https://sample.doordash.example/taco-town-main",
+            "landing_page_url": "https://sample.doordash.example/taco-town-main/write-review",
+            "connection_status": "Connected",
+            "is_connected": true
+        },
+        "flag": [],
+        "plan": "",
+        "review_flag": null,
+        "is_flaggable": false,
+        "flag_status": "none",
+        "flag_details": null,
+        "response_capabilities": { "manual": true, "ai": true, "reason": null },
+        "reply_rules": {
+            "min_length": 0,
+            "max_length": 280,
+            "ai_max_length": 280,
+            "reply_window_days": 7,
+            "can_reply": true,
+            "can_delete": true,
+            "block_reason": null
+        },
+        "response": null
+    },
+    "checkUnamePass": 1,
+    "standalone_type": null,
+    "standalone_popup_message": ""
+}

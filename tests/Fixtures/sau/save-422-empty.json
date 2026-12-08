@@ -1,0 +1,4 @@
+{
+    "message": "The response field is required.",
+    "errors": { "response": ["The response field is required."] }
+}

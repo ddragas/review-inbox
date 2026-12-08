@@ -1,0 +1,8 @@
+{
+    "message": "DoorDash doesn't allow a sent reply to be deleted.",
+    "status": "error",
+    "errors": {
+        "response_id": ["DoorDash doesn't allow a sent reply to be deleted."],
+        "reply_rule": { "code": "delete_not_allowed" }
+    }
+}

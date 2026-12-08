@@ -1,0 +1,9 @@
+{
+    "message": "This review site is not connected for this store. Please connect it before responding.",
+    "status": "error",
+    "errors": {
+        "connection": [
+            "This review site is not connected for this store. Please connect it before responding."
+        ]
+    }
+}

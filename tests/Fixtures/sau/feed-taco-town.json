@@ -1,0 +1,1272 @@
+{
+    "data": [
+        {
+            "id": 9600029,
+            "external_review_id": "sbx_tripadvisor_9600029",
+            "review_url": null,
+            "created_at": "2026-12-07T10:30:42+00:00",
+            "updated_at": "2026-12-07T10:30:42+00:00",
+            "deleted_at": null,
+            "source_platform": "tripadvisor",
+            "review": {
+                "id": 9600029,
+                "reviewer": "Riley K.",
+                "rating": 3,
+                "message": "Average for the area\nWe were in town for a conference and walked over for dinner. The Caesar salad was fine, the swordfish slightly dry. Atmosphere is relaxed and the view is nice. Nothing wrong, nothing memorable either.",
+                "review_date": "2026-12-07T09:30:42.894000Z"
+            },
+            "reviewsite": {
+                "id": 8,
+                "name": "Tripadvisor",
+                "link": "https://www.tripadvisor.com",
+                "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/tripadvisor.svg",
+                "review_site_color": "#00AF87",
+                "auth_type": "default",
+                "collection_supported": true,
+                "posting_enabled": true
+            },
+            "store": {
+                "id": 985007,
+                "name": "Taco Town - Main",
+                "slug": "taco-town-main",
+                "address": "100 Congress Ave, Austin, TX"
+            },
+            "store_reviewsite": {
+                "id": 986012,
+                "url": "https://sample.tripadvisor.example/taco-town-main",
+                "landing_page_url": "https://sample.tripadvisor.example/taco-town-main/write-review",
+                "connection_status": "Connected",
+                "is_connected": true
+            },
+            "flag": [],
+            "plan": "",
+            "review_flag": null,
+            "is_flaggable": true,
+            "flag_status": "none",
+            "flag_details": null,
+            "response_capabilities": {
+                "manual": true,
+                "ai": true,
+                "reason": null
+            },
+            "reply_rules": {
+                "min_length": 0,
+                "max_length": 1000,
+                "ai_max_length": 400,
+                "reply_window_days": null,
+                "can_reply": true,
+                "can_delete": true,
+                "block_reason": null
+            },
+            "response": null
+        },
+        {
+            "id": 9600025,
+            "external_review_id": "sbx_grubhub_9600025",
+            "review_url": null,
+            "created_at": "2026-12-07T10:30:42+00:00",
+            "updated_at": "2026-12-07T10:30:42+00:00",
+            "deleted_at": null,
+            "source_platform": "grubhub",
+            "review": {
+                "id": 9600025,
+                "reviewer": "Raj R.",
+                "rating": 4,
+                "message": "Fish tacos were good, a little light on fish. Arrived quickly and well packed.",
+                "review_date": "2026-12-07T09:30:42.695000Z"
+            },
+            "reviewsite": {
+                "id": 84,
+                "name": "Grubhub",
+                "link": "https://www.grubhub.com",
+                "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/grubhub.svg",
+                "review_site_color": "#F63440",
+                "auth_type": "default",
+                "collection_supported": true,
+                "posting_enabled": true
+            },
+            "store": {
+                "id": 985007,
+                "name": "Taco Town - Main",
+                "slug": "taco-town-main",
+                "address": "100 Congress Ave, Austin, TX"
+            },
+            "store_reviewsite": {
+                "id": 986011,
+                "url": "https://sample.grubhub.example/taco-town-main",
+                "landing_page_url": "https://sample.grubhub.example/taco-town-main/write-review",
+                "connection_status": "Connected",
+                "is_connected": true
+            },
+            "flag": [],
+            "plan": "",
+            "review_flag": null,
+            "is_flaggable": false,
+            "flag_status": "none",
+            "flag_details": null,
+            "response_capabilities": {
+                "manual": true,
+                "ai": true,
+                "reason": null
+            },
+            "reply_rules": {
+                "min_length": 0,
+                "max_length": 1000,
+                "ai_max_length": 400,
+                "reply_window_days": 14,
+                "can_reply": true,
+                "can_delete": true,
+                "block_reason": null
+            },
+            "response": null
+        },
+        {
+            "id": 9600021,
+            "external_review_id": "sbx_ubereats_9600021",
+            "review_url": null,
+            "created_at": "2026-12-07T10:30:42+00:00",
+            "updated_at": "2026-12-07T10:30:42+00:00",
+            "deleted_at": null,
+            "source_platform": "ubereats",
+            "review": {
+                "id": 9600021,
+                "reviewer": "Andre D.",
+                "rating": 2,
+                "message": "Ordered the grilled swordfish plate and got fish tacos instead. Tacos were fine but not what I paid for.",
+                "review_date": "2026-12-07T09:30:42.424000Z"
+            },
+            "reviewsite": {
+                "id": 86,
+                "name": "Uber Eats",
+                "link": "https://www.ubereats.com",
+                "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/ubereats.svg",
+                "review_site_color": "#06C167",
+                "auth_type": "default",
+                "collection_supported": true,
+                "posting_enabled": true
+            },
+            "store": {
+                "id": 985007,
+                "name": "Taco Town - Main",
+                "slug": "taco-town-main",
+                "address": "100 Congress Ave, Austin, TX"
+            },
+            "store_reviewsite": {
+                "id": 986010,
+                "url": "https://sample.ubereats.example/taco-town-main",
+                "landing_page_url": "https://sample.ubereats.example/taco-town-main/write-review",
+                "connection_status": "Connected",
+                "is_connected": true
+            },
+            "flag": [],
+            "plan": "",
+            "review_flag": null,
+            "is_flaggable": false,
+            "flag_status": "none",
+            "flag_details": null,
+            "response_capabilities": {
+                "manual": true,
+                "ai": true,
+                "reason": null
+            },
+            "reply_rules": {
+                "min_length": 0,
+                "max_length": 600,
+                "ai_max_length": 400,
+                "reply_window_days": 7,
+                "can_reply": true,
+                "can_delete": true,
+                "block_reason": null
+            },
+            "response": null
+        },
+        {
+            "id": 9600017,
+            "external_review_id": "sbx_doordash_9600017",
+            "review_url": null,
+            "created_at": "2026-12-07T10:30:42+00:00",
+            "updated_at": "2026-12-07T10:30:42+00:00",
+            "deleted_at": null,
+            "source_platform": "doordash",
+            "review": {
+                "id": 9600017,
+                "reviewer": "Andre D.",
+                "rating": 1,
+                "message": "Order took over an hour, chowder cold, tacos missing.",
+                "review_date": "2026-12-07T09:30:42.195000Z"
+            },
+            "reviewsite": {
+                "id": 85,
+                "name": "DoorDash",
+                "link": "https://www.doordash.com",
+                "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/doordash.svg",
+                "review_site_color": "#FF3008",
+                "auth_type": "default",
+                "collection_supported": true,
+                "posting_enabled": true
+            },
+            "store": {
+                "id": 985007,
+                "name": "Taco Town - Main",
+                "slug": "taco-town-main",
+                "address": "100 Congress Ave, Austin, TX"
+            },
+            "store_reviewsite": {
+                "id": 986009,
+                "url": "https://sample.doordash.example/taco-town-main",
+                "landing_page_url": "https://sample.doordash.example/taco-town-main/write-review",
+                "connection_status": "Connected",
+                "is_connected": true
+            },
+            "flag": [],
+            "plan": "",
+            "review_flag": null,
+            "is_flaggable": false,
+            "flag_status": "none",
+            "flag_details": null,
+            "response_capabilities": {
+                "manual": true,
+                "ai": true,
+                "reason": null
+            },
+            "reply_rules": {
+                "min_length": 0,
+                "max_length": 280,
+                "ai_max_length": 280,
+                "reply_window_days": 7,
+                "can_reply": true,
+                "can_delete": true,
+                "block_reason": null
+            },
+            "response": null
+        },
+        {
+            "id": 9600013,
+            "external_review_id": "sbx_google_9600013",
+            "review_url": null,
+            "created_at": "2026-12-07T10:30:41+00:00",
+            "updated_at": "2026-12-07T10:30:41+00:00",
+            "deleted_at": null,
+            "source_platform": "google",
+            "review": {
+                "id": 9600013,
+                "reviewer": "Brandon D.",
+                "rating": 4,
+                "message": "Lobster roll was solid. Service was a bit slow on a Friday night but our server was friendly about it.",
+                "review_date": "2026-12-07T09:30:41.954000Z"
+            },
+            "reviewsite": {
+                "id": 44,
+                "name": "Google",
+                "link": "http://maps.google.com",
+                "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/google.svg",
+                "review_site_color": "#4285F4",
+                "auth_type": "oauth",
+                "collection_supported": true,
+                "posting_enabled": true
+            },
+            "store": {
+                "id": 985007,
+                "name": "Taco Town - Main",
+                "slug": "taco-town-main",
+                "address": "100 Congress Ave, Austin, TX"
+            },
+            "store_reviewsite": {
+                "id": 986008,
+                "url": "https://sample.google.example/taco-town-main",
+                "landing_page_url": "https://sample.google.example/taco-town-main/write-review",
+                "connection_status": "Connected",
+                "is_connected": true
+            },
+            "flag": [],
+            "plan": "",
+            "review_flag": null,
+            "is_flaggable": true,
+            "flag_status": "none",
+            "flag_details": null,
+            "response_capabilities": {
+                "manual": true,
+                "ai": true,
+                "reason": null
+            },
+            "reply_rules": {
+                "min_length": 0,
+                "max_length": 4096,
+                "ai_max_length": 400,
+                "reply_window_days": null,
+                "can_reply": true,
+                "can_delete": true,
+                "block_reason": null
+            },
+            "response": null
+        },
+        {
+            "id": 9600030,
+            "external_review_id": "sbx_tripadvisor_9600030",
+            "review_url": null,
+            "created_at": "2026-12-05T10:30:42+00:00",
+            "updated_at": "2026-12-05T10:30:42+00:00",
+            "deleted_at": null,
+            "source_platform": "tripadvisor",
+            "review": {
+                "id": 9600030,
+                "reviewer": "Kayla R.",
+                "rating": 5,
+                "message": "Family favorite\nOur family visits San Diego every August and this is our first stop. The kids fish and chips is a hit, and I always get the chowder. Staff remember us year after year. It feels like coming home.",
+                "review_date": "2026-12-05T09:30:42.894000Z"
+            },
+            "reviewsite": {
+                "id": 8,
+                "name": "Tripadvisor",
+                "link": "https://www.tripadvisor.com",
+                "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/tripadvisor.svg",
+                "review_site_color": "#00AF87",
+                "auth_type": "default",
+                "collection_supported": true,
+                "posting_enabled": true
+            },
+            "store": {
+                "id": 985007,
+                "name": "Taco Town - Main",
+                "slug": "taco-town-main",
+                "address": "100 Congress Ave, Austin, TX"
+            },
+            "store_reviewsite": {
+                "id": 986012,
+                "url": "https://sample.tripadvisor.example/taco-town-main",
+                "landing_page_url": "https://sample.tripadvisor.example/taco-town-main/write-review",
+                "connection_status": "Connected",
+                "is_connected": true
+            },
+            "flag": [],
+            "plan": "",
+            "review_flag": null,
+            "is_flaggable": true,
+            "flag_status": "none",
+            "flag_details": null,
+            "response_capabilities": {
+                "manual": true,
+                "ai": true,
+                "reason": null
+            },
+            "reply_rules": {
+                "min_length": 0,
+                "max_length": 1000,
+                "ai_max_length": 400,
+                "reply_window_days": null,
+                "can_reply": true,
+                "can_delete": true,
+                "block_reason": null
+            },
+            "response": null
+        },
+        {
+            "id": 9600026,
+            "external_review_id": "sbx_grubhub_9600026",
+            "review_url": null,
+            "created_at": "2026-12-05T10:30:42+00:00",
+            "updated_at": "2026-12-05T10:30:42+00:00",
+            "deleted_at": null,
+            "source_platform": "grubhub",
+            "review": {
+                "id": 9600026,
+                "reviewer": "Jake S.",
+                "rating": 5,
+                "message": "Lemonade and key lime pie for a sweet afternoon treat. Both excellent.",
+                "review_date": "2026-12-05T09:30:42.695000Z"
+            },
+            "reviewsite": {
+                "id": 84,
+                "name": "Grubhub",
+                "link": "https://www.grubhub.com",
+                "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/grubhub.svg",
+                "review_site_color": "#F63440",
+                "auth_type": "default",
+                "collection_supported": true,
+                "posting_enabled": true
+            },
+            "store": {
+                "id": 985007,
+                "name": "Taco Town - Main",
+                "slug": "taco-town-main",
+                "address": "100 Congress Ave, Austin, TX"
+            },
+            "store_reviewsite": {
+                "id": 986011,
+                "url": "https://sample.grubhub.example/taco-town-main",
+                "landing_page_url": "https://sample.grubhub.example/taco-town-main/write-review",
+                "connection_status": "Connected",
+                "is_connected": true
+            },
+            "flag": [],
+            "plan": "",
+            "review_flag": null,
+            "is_flaggable": false,
+            "flag_status": "none",
+            "flag_details": null,
+            "response_capabilities": {
+                "manual": true,
+                "ai": true,
+                "reason": null
+            },
+            "reply_rules": {
+                "min_length": 0,
+                "max_length": 1000,
+                "ai_max_length": 400,
+                "reply_window_days": 14,
+                "can_reply": true,
+                "can_delete": true,
+                "block_reason": null
+            },
+            "response": null
+        },
+        {
+            "id": 9600022,
+            "external_review_id": "sbx_ubereats_9600022",
+            "review_url": null,
+            "created_at": "2026-12-05T10:30:42+00:00",
+            "updated_at": "2026-12-05T10:30:42+00:00",
+            "deleted_at": null,
+            "source_platform": "ubereats",
+            "review": {
+                "id": 9600022,
+                "reviewer": "Lena S.",
+                "rating": 2,
+                "message": "Shrimp burrito had maybe four shrimp in it. Mostly rice. Used to be better.",
+                "review_date": "2026-12-05T09:30:42.424000Z"
+            },
+            "reviewsite": {
+                "id": 86,
+                "name": "Uber Eats",
+                "link": "https://www.ubereats.com",
+                "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/ubereats.svg",
+                "review_site_color": "#06C167",
+                "auth_type": "default",
+                "collection_supported": true,
+                "posting_enabled": true
+            },
+            "store": {
+                "id": 985007,
+                "name": "Taco Town - Main",
+                "slug": "taco-town-main",
+                "address": "100 Congress Ave, Austin, TX"
+            },
+            "store_reviewsite": {
+                "id": 986010,
+                "url": "https://sample.ubereats.example/taco-town-main",
+                "landing_page_url": "https://sample.ubereats.example/taco-town-main/write-review",
+                "connection_status": "Connected",
+                "is_connected": true
+            },
+            "flag": [],
+            "plan": "",
+            "review_flag": null,
+            "is_flaggable": false,
+            "flag_status": "none",
+            "flag_details": null,
+            "response_capabilities": {
+                "manual": true,
+                "ai": true,
+                "reason": null
+            },
+            "reply_rules": {
+                "min_length": 0,
+                "max_length": 600,
+                "ai_max_length": 400,
+                "reply_window_days": 7,
+                "can_reply": true,
+                "can_delete": true,
+                "block_reason": null
+            },
+            "response": null
+        },
+        {
+            "id": 9600018,
+            "external_review_id": "sbx_doordash_9600018",
+            "review_url": null,
+            "created_at": "2026-12-05T10:30:42+00:00",
+            "updated_at": "2026-12-05T10:30:42+00:00",
+            "deleted_at": null,
+            "source_platform": "doordash",
+            "review": {
+                "id": 9600018,
+                "reviewer": "Priya G.",
+                "rating": 2,
+                "message": "Chowder was lukewarm, lobster roll ok.",
+                "review_date": "2026-12-05T09:30:42.195000Z"
+            },
+            "reviewsite": {
+                "id": 85,
+                "name": "DoorDash",
+                "link": "https://www.doordash.com",
+                "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/doordash.svg",
+                "review_site_color": "#FF3008",
+                "auth_type": "default",
+                "collection_supported": true,
+                "posting_enabled": true
+            },
+            "store": {
+                "id": 985007,
+                "name": "Taco Town - Main",
+                "slug": "taco-town-main",
+                "address": "100 Congress Ave, Austin, TX"
+            },
+            "store_reviewsite": {
+                "id": 986009,
+                "url": "https://sample.doordash.example/taco-town-main",
+                "landing_page_url": "https://sample.doordash.example/taco-town-main/write-review",
+                "connection_status": "Connected",
+                "is_connected": true
+            },
+            "flag": [],
+            "plan": "",
+            "review_flag": null,
+            "is_flaggable": false,
+            "flag_status": "none",
+            "flag_details": null,
+            "response_capabilities": {
+                "manual": true,
+                "ai": true,
+                "reason": null
+            },
+            "reply_rules": {
+                "min_length": 0,
+                "max_length": 280,
+                "ai_max_length": 280,
+                "reply_window_days": 7,
+                "can_reply": true,
+                "can_delete": true,
+                "block_reason": null
+            },
+            "response": null
+        },
+        {
+            "id": 9600014,
+            "external_review_id": "sbx_google_9600014",
+            "review_url": null,
+            "created_at": "2026-12-05T10:30:41+00:00",
+            "updated_at": "2026-12-05T10:30:41+00:00",
+            "deleted_at": null,
+            "source_platform": "google",
+            "review": {
+                "id": 9600014,
+                "reviewer": "Jordan R.",
+                "rating": 5,
+                "message": "Summer lunch spot of choice. Fish tacos with an ocean breeze, what else do you need.",
+                "review_date": "2026-12-05T09:30:41.954000Z"
+            },
+            "reviewsite": {
+                "id": 44,
+                "name": "Google",
+                "link": "http://maps.google.com",
+                "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/google.svg",
+                "review_site_color": "#4285F4",
+                "auth_type": "oauth",
+                "collection_supported": true,
+                "posting_enabled": true
+            },
+            "store": {
+                "id": 985007,
+                "name": "Taco Town - Main",
+                "slug": "taco-town-main",
+                "address": "100 Congress Ave, Austin, TX"
+            },
+            "store_reviewsite": {
+                "id": 986008,
+                "url": "https://sample.google.example/taco-town-main",
+                "landing_page_url": "https://sample.google.example/taco-town-main/write-review",
+                "connection_status": "Connected",
+                "is_connected": true
+            },
+            "flag": [],
+            "plan": "",
+            "review_flag": null,
+            "is_flaggable": true,
+            "flag_status": "none",
+            "flag_details": null,
+            "response_capabilities": {
+                "manual": true,
+                "ai": true,
+                "reason": null
+            },
+            "reply_rules": {
+                "min_length": 0,
+                "max_length": 4096,
+                "ai_max_length": 400,
+                "reply_window_days": null,
+                "can_reply": true,
+                "can_delete": true,
+                "block_reason": null
+            },
+            "response": null
+        },
+        {
+            "id": 9600031,
+            "external_review_id": "sbx_tripadvisor_9600031",
+            "review_url": null,
+            "created_at": "2026-12-03T10:30:42+00:00",
+            "updated_at": "2026-12-03T10:30:42+00:00",
+            "deleted_at": null,
+            "source_platform": "tripadvisor",
+            "review": {
+                "id": 9600031,
+                "reviewer": "James R.",
+                "rating": 5,
+                "message": "Pre-Thanksgiving family dinner\nOur whole family came in the weekend before Thanksgiving. They pushed tables together for twelve of us and kept everything running smoothly. Grandpa declared the swordfish the best he'd had. Great memories.",
+                "review_date": "2026-12-03T09:30:42.894000Z"
+            },
+            "reviewsite": {
+                "id": 8,
+                "name": "Tripadvisor",
+                "link": "https://www.tripadvisor.com",
+                "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/tripadvisor.svg",
+                "review_site_color": "#00AF87",
+                "auth_type": "default",
+                "collection_supported": true,
+                "posting_enabled": true
+            },
+            "store": {
+                "id": 985007,
+                "name": "Taco Town - Main",
+                "slug": "taco-town-main",
+                "address": "100 Congress Ave, Austin, TX"
+            },
+            "store_reviewsite": {
+                "id": 986012,
+                "url": "https://sample.tripadvisor.example/taco-town-main",
+                "landing_page_url": "https://sample.tripadvisor.example/taco-town-main/write-review",
+                "connection_status": "Connected",
+                "is_connected": true
+            },
+            "flag": [],
+            "plan": "",
+            "review_flag": null,
+            "is_flaggable": true,
+            "flag_status": "none",
+            "flag_details": null,
+            "response_capabilities": {
+                "manual": true,
+                "ai": true,
+                "reason": null
+            },
+            "reply_rules": {
+                "min_length": 0,
+                "max_length": 1000,
+                "ai_max_length": 400,
+                "reply_window_days": null,
+                "can_reply": true,
+                "can_delete": true,
+                "block_reason": null
+            },
+            "response": null
+        },
+        {
+            "id": 9600027,
+            "external_review_id": "sbx_grubhub_9600027",
+            "review_url": null,
+            "created_at": "2026-12-03T10:30:42+00:00",
+            "updated_at": "2026-12-03T10:30:42+00:00",
+            "deleted_at": null,
+            "source_platform": "grubhub",
+            "review": {
+                "id": 9600027,
+                "reviewer": "Hector M.",
+                "rating": 5,
+                "message": "Grilled swordfish was amazing. Arrived hot with a nice lemon wedge.",
+                "review_date": "2026-12-03T09:30:42.695000Z"
+            },
+            "reviewsite": {
+                "id": 84,
+                "name": "Grubhub",
+                "link": "https://www.grubhub.com",
+                "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/grubhub.svg",
+                "review_site_color": "#F63440",
+                "auth_type": "default",
+                "collection_supported": true,
+                "posting_enabled": true
+            },
+            "store": {
+                "id": 985007,
+                "name": "Taco Town - Main",
+                "slug": "taco-town-main",
+                "address": "100 Congress Ave, Austin, TX"
+            },
+            "store_reviewsite": {
+                "id": 986011,
+                "url": "https://sample.grubhub.example/taco-town-main",
+                "landing_page_url": "https://sample.grubhub.example/taco-town-main/write-review",
+                "connection_status": "Connected",
+                "is_connected": true
+            },
+            "flag": [],
+            "plan": "",
+            "review_flag": null,
+            "is_flaggable": false,
+            "flag_status": "none",
+            "flag_details": null,
+            "response_capabilities": {
+                "manual": true,
+                "ai": true,
+                "reason": null
+            },
+            "reply_rules": {
+                "min_length": 0,
+                "max_length": 1000,
+                "ai_max_length": 400,
+                "reply_window_days": 14,
+                "can_reply": true,
+                "can_delete": true,
+                "block_reason": null
+            },
+            "response": null
+        },
+        {
+            "id": 9600023,
+            "external_review_id": "sbx_ubereats_9600023",
+            "review_url": null,
+            "created_at": "2026-12-03T10:30:42+00:00",
+            "updated_at": "2026-12-03T10:30:42+00:00",
+            "deleted_at": null,
+            "source_platform": "ubereats",
+            "review": {
+                "id": 9600023,
+                "reviewer": "Nina W.",
+                "rating": 5,
+                "message": "Al pastor taco has real pineapple on it. Horchata was cold and not too sweet. Love this place.",
+                "review_date": "2026-12-03T09:30:42.424000Z"
+            },
+            "reviewsite": {
+                "id": 86,
+                "name": "Uber Eats",
+                "link": "https://www.ubereats.com",
+                "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/ubereats.svg",
+                "review_site_color": "#06C167",
+                "auth_type": "default",
+                "collection_supported": true,
+                "posting_enabled": true
+            },
+            "store": {
+                "id": 985007,
+                "name": "Taco Town - Main",
+                "slug": "taco-town-main",
+                "address": "100 Congress Ave, Austin, TX"
+            },
+            "store_reviewsite": {
+                "id": 986010,
+                "url": "https://sample.ubereats.example/taco-town-main",
+                "landing_page_url": "https://sample.ubereats.example/taco-town-main/write-review",
+                "connection_status": "Connected",
+                "is_connected": true
+            },
+            "flag": [],
+            "plan": "",
+            "review_flag": null,
+            "is_flaggable": false,
+            "flag_status": "none",
+            "flag_details": null,
+            "response_capabilities": {
+                "manual": true,
+                "ai": true,
+                "reason": null
+            },
+            "reply_rules": {
+                "min_length": 0,
+                "max_length": 600,
+                "ai_max_length": 400,
+                "reply_window_days": 7,
+                "can_reply": true,
+                "can_delete": true,
+                "block_reason": null
+            },
+            "response": null
+        },
+        {
+            "id": 9600019,
+            "external_review_id": "sbx_doordash_9600019",
+            "review_url": null,
+            "created_at": "2026-12-03T10:30:42+00:00",
+            "updated_at": "2026-12-03T10:30:42+00:00",
+            "deleted_at": null,
+            "source_platform": "doordash",
+            "review": {
+                "id": 9600019,
+                "reviewer": "Ethan D.",
+                "rating": 1,
+                "message": "Missing half my order. Paid for two lobster rolls, got one.",
+                "review_date": "2026-12-03T09:30:42.195000Z"
+            },
+            "reviewsite": {
+                "id": 85,
+                "name": "DoorDash",
+                "link": "https://www.doordash.com",
+                "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/doordash.svg",
+                "review_site_color": "#FF3008",
+                "auth_type": "default",
+                "collection_supported": true,
+                "posting_enabled": true
+            },
+            "store": {
+                "id": 985007,
+                "name": "Taco Town - Main",
+                "slug": "taco-town-main",
+                "address": "100 Congress Ave, Austin, TX"
+            },
+            "store_reviewsite": {
+                "id": 986009,
+                "url": "https://sample.doordash.example/taco-town-main",
+                "landing_page_url": "https://sample.doordash.example/taco-town-main/write-review",
+                "connection_status": "Connected",
+                "is_connected": true
+            },
+            "flag": [],
+            "plan": "",
+            "review_flag": null,
+            "is_flaggable": false,
+            "flag_status": "none",
+            "flag_details": null,
+            "response_capabilities": {
+                "manual": true,
+                "ai": true,
+                "reason": null
+            },
+            "reply_rules": {
+                "min_length": 0,
+                "max_length": 280,
+                "ai_max_length": 280,
+                "reply_window_days": 7,
+                "can_reply": true,
+                "can_delete": true,
+                "block_reason": null
+            },
+            "response": null
+        },
+        {
+            "id": 9600015,
+            "external_review_id": "sbx_google_9600015",
+            "review_url": null,
+            "created_at": "2026-12-03T10:30:41+00:00",
+            "updated_at": "2026-12-03T10:30:41+00:00",
+            "deleted_at": null,
+            "source_platform": "google",
+            "review": {
+                "id": 9600015,
+                "reviewer": "Holly L.",
+                "rating": 1,
+                "message": "Charged me for 4 tacos and I got 3. When I pointed it out I was told to wait, then nobody came back. Left after 20 minutes.",
+                "review_date": "2026-12-03T09:30:41.954000Z"
+            },
+            "reviewsite": {
+                "id": 44,
+                "name": "Google",
+                "link": "http://maps.google.com",
+                "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/google.svg",
+                "review_site_color": "#4285F4",
+                "auth_type": "oauth",
+                "collection_supported": true,
+                "posting_enabled": true
+            },
+            "store": {
+                "id": 985007,
+                "name": "Taco Town - Main",
+                "slug": "taco-town-main",
+                "address": "100 Congress Ave, Austin, TX"
+            },
+            "store_reviewsite": {
+                "id": 986008,
+                "url": "https://sample.google.example/taco-town-main",
+                "landing_page_url": "https://sample.google.example/taco-town-main/write-review",
+                "connection_status": "Connected",
+                "is_connected": true
+            },
+            "flag": [],
+            "plan": "",
+            "review_flag": null,
+            "is_flaggable": true,
+            "flag_status": "none",
+            "flag_details": null,
+            "response_capabilities": {
+                "manual": true,
+                "ai": true,
+                "reason": null
+            },
+            "reply_rules": {
+                "min_length": 0,
+                "max_length": 4096,
+                "ai_max_length": 400,
+                "reply_window_days": null,
+                "can_reply": true,
+                "can_delete": true,
+                "block_reason": null
+            },
+            "response": null
+        },
+        {
+            "id": 9600032,
+            "external_review_id": "sbx_tripadvisor_9600032",
+            "review_url": null,
+            "created_at": "2026-12-01T10:30:42+00:00",
+            "updated_at": "2026-12-01T10:30:42+00:00",
+            "deleted_at": null,
+            "source_platform": "tripadvisor",
+            "review": {
+                "id": 9600032,
+                "reviewer": "Lucia O.",
+                "rating": 5,
+                "message": "Romantic sunset dinner\nMy boyfriend surprised me with dinner here during our weekend trip. We got a table right at sunset. The grilled swordfish was light and flavorful. Our server was attentive and recommended the key lime pie, which we devoured.",
+                "review_date": "2026-12-01T09:30:42.894000Z"
+            },
+            "reviewsite": {
+                "id": 8,
+                "name": "Tripadvisor",
+                "link": "https://www.tripadvisor.com",
+                "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/tripadvisor.svg",
+                "review_site_color": "#00AF87",
+                "auth_type": "default",
+                "collection_supported": true,
+                "posting_enabled": true
+            },
+            "store": {
+                "id": 985007,
+                "name": "Taco Town - Main",
+                "slug": "taco-town-main",
+                "address": "100 Congress Ave, Austin, TX"
+            },
+            "store_reviewsite": {
+                "id": 986012,
+                "url": "https://sample.tripadvisor.example/taco-town-main",
+                "landing_page_url": "https://sample.tripadvisor.example/taco-town-main/write-review",
+                "connection_status": "Connected",
+                "is_connected": true
+            },
+            "flag": [],
+            "plan": "",
+            "review_flag": null,
+            "is_flaggable": true,
+            "flag_status": "none",
+            "flag_details": null,
+            "response_capabilities": {
+                "manual": true,
+                "ai": true,
+                "reason": null
+            },
+            "reply_rules": {
+                "min_length": 0,
+                "max_length": 1000,
+                "ai_max_length": 400,
+                "reply_window_days": null,
+                "can_reply": true,
+                "can_delete": true,
+                "block_reason": null
+            },
+            "response": null
+        },
+        {
+            "id": 9600028,
+            "external_review_id": "sbx_grubhub_9600028",
+            "review_url": null,
+            "created_at": "2026-12-01T10:30:42+00:00",
+            "updated_at": "2026-12-01T10:30:42+00:00",
+            "deleted_at": null,
+            "source_platform": "grubhub",
+            "review": {
+                "id": 9600028,
+                "reviewer": "Marcus W.",
+                "rating": 3,
+                "message": "Food was decent but the chowder arrived lukewarm and the bread was missing.",
+                "review_date": "2026-12-01T09:30:42.695000Z"
+            },
+            "reviewsite": {
+                "id": 84,
+                "name": "Grubhub",
+                "link": "https://www.grubhub.com",
+                "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/grubhub.svg",
+                "review_site_color": "#F63440",
+                "auth_type": "default",
+                "collection_supported": true,
+                "posting_enabled": true
+            },
+            "store": {
+                "id": 985007,
+                "name": "Taco Town - Main",
+                "slug": "taco-town-main",
+                "address": "100 Congress Ave, Austin, TX"
+            },
+            "store_reviewsite": {
+                "id": 986011,
+                "url": "https://sample.grubhub.example/taco-town-main",
+                "landing_page_url": "https://sample.grubhub.example/taco-town-main/write-review",
+                "connection_status": "Connected",
+                "is_connected": true
+            },
+            "flag": [],
+            "plan": "",
+            "review_flag": null,
+            "is_flaggable": false,
+            "flag_status": "none",
+            "flag_details": null,
+            "response_capabilities": {
+                "manual": true,
+                "ai": true,
+                "reason": null
+            },
+            "reply_rules": {
+                "min_length": 0,
+                "max_length": 1000,
+                "ai_max_length": 400,
+                "reply_window_days": 14,
+                "can_reply": true,
+                "can_delete": true,
+                "block_reason": null
+            },
+            "response": null
+        },
+        {
+            "id": 9600024,
+            "external_review_id": "sbx_ubereats_9600024",
+            "review_url": null,
+            "created_at": "2026-12-01T10:30:42+00:00",
+            "updated_at": "2026-12-01T10:30:42+00:00",
+            "deleted_at": null,
+            "source_platform": "ubereats",
+            "review": {
+                "id": 9600024,
+                "reviewer": "Ethan E.",
+                "rating": 1,
+                "message": "Wrong order entirely. I got someone else's veggie bowl and no tacos at all.",
+                "review_date": "2026-12-01T09:30:42.424000Z"
+            },
+            "reviewsite": {
+                "id": 86,
+                "name": "Uber Eats",
+                "link": "https://www.ubereats.com",
+                "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/ubereats.svg",
+                "review_site_color": "#06C167",
+                "auth_type": "default",
+                "collection_supported": true,
+                "posting_enabled": true
+            },
+            "store": {
+                "id": 985007,
+                "name": "Taco Town - Main",
+                "slug": "taco-town-main",
+                "address": "100 Congress Ave, Austin, TX"
+            },
+            "store_reviewsite": {
+                "id": 986010,
+                "url": "https://sample.ubereats.example/taco-town-main",
+                "landing_page_url": "https://sample.ubereats.example/taco-town-main/write-review",
+                "connection_status": "Connected",
+                "is_connected": true
+            },
+            "flag": [],
+            "plan": "",
+            "review_flag": null,
+            "is_flaggable": false,
+            "flag_status": "none",
+            "flag_details": null,
+            "response_capabilities": {
+                "manual": true,
+                "ai": true,
+                "reason": null
+            },
+            "reply_rules": {
+                "min_length": 0,
+                "max_length": 600,
+                "ai_max_length": 400,
+                "reply_window_days": 7,
+                "can_reply": false,
+                "can_delete": true,
+                "block_reason": "reply_window_closed"
+            },
+            "response": null
+        },
+        {
+            "id": 9600020,
+            "external_review_id": "sbx_doordash_9600020",
+            "review_url": null,
+            "created_at": "2026-12-01T10:30:42+00:00",
+            "updated_at": "2026-12-01T10:30:42+00:00",
+            "deleted_at": null,
+            "source_platform": "doordash",
+            "review": {
+                "id": 9600020,
+                "reviewer": "James L.",
+                "rating": 5,
+                "message": "Veggie bowl was huge and fresh",
+                "review_date": "2026-12-01T09:30:42.195000Z"
+            },
+            "reviewsite": {
+                "id": 85,
+                "name": "DoorDash",
+                "link": "https://www.doordash.com",
+                "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/doordash.svg",
+                "review_site_color": "#FF3008",
+                "auth_type": "default",
+                "collection_supported": true,
+                "posting_enabled": true
+            },
+            "store": {
+                "id": 985007,
+                "name": "Taco Town - Main",
+                "slug": "taco-town-main",
+                "address": "100 Congress Ave, Austin, TX"
+            },
+            "store_reviewsite": {
+                "id": 986009,
+                "url": "https://sample.doordash.example/taco-town-main",
+                "landing_page_url": "https://sample.doordash.example/taco-town-main/write-review",
+                "connection_status": "Connected",
+                "is_connected": true
+            },
+            "flag": [],
+            "plan": "",
+            "review_flag": null,
+            "is_flaggable": false,
+            "flag_status": "none",
+            "flag_details": null,
+            "response_capabilities": {
+                "manual": true,
+                "ai": true,
+                "reason": null
+            },
+            "reply_rules": {
+                "min_length": 0,
+                "max_length": 280,
+                "ai_max_length": 280,
+                "reply_window_days": 7,
+                "can_reply": false,
+                "can_delete": true,
+                "block_reason": "reply_window_closed"
+            },
+            "response": null
+        },
+        {
+            "id": 9600016,
+            "external_review_id": "sbx_google_9600016",
+            "review_url": null,
+            "created_at": "2026-12-01T10:30:41+00:00",
+            "updated_at": "2026-12-01T10:30:41+00:00",
+            "deleted_at": null,
+            "source_platform": "google",
+            "review": {
+                "id": 9600016,
+                "reviewer": "Elijah V.",
+                "rating": 5,
+                "message": "Came back after a so so visit in the spring and wow, big difference. Food came out quick, tacos were hot and crispy. Glad I gave it another shot.",
+                "review_date": "2026-12-01T09:30:41.954000Z"
+            },
+            "reviewsite": {
+                "id": 44,
+                "name": "Google",
+                "link": "http://maps.google.com",
+                "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/google.svg",
+                "review_site_color": "#4285F4",
+                "auth_type": "oauth",
+                "collection_supported": true,
+                "posting_enabled": true
+            },
+            "store": {
+                "id": 985007,
+                "name": "Taco Town - Main",
+                "slug": "taco-town-main",
+                "address": "100 Congress Ave, Austin, TX"
+            },
+            "store_reviewsite": {
+                "id": 986008,
+                "url": "https://sample.google.example/taco-town-main",
+                "landing_page_url": "https://sample.google.example/taco-town-main/write-review",
+                "connection_status": "Connected",
+                "is_connected": true
+            },
+            "flag": [],
+            "plan": "",
+            "review_flag": null,
+            "is_flaggable": true,
+            "flag_status": "none",
+            "flag_details": null,
+            "response_capabilities": {
+                "manual": true,
+                "ai": true,
+                "reason": null
+            },
+            "reply_rules": {
+                "min_length": 0,
+                "max_length": 4096,
+                "ai_max_length": 400,
+                "reply_window_days": null,
+                "can_reply": true,
+                "can_delete": true,
+                "block_reason": null
+            },
+            "response": null
+        }
+    ],
+    "links": {
+        "first": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/api/v3/partner/report/review-response/feed?page=1",
+        "last": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/api/v3/partner/report/review-response/feed?page=1",
+        "prev": null,
+        "next": null
+    },
+    "meta": {
+        "current_page": 1,
+        "from": 1,
+        "last_page": 1,
+        "links": [
+            {
+                "url": null,
+                "label": "&laquo; Previous",
+                "page": null,
+                "active": false
+            },
+            {
+                "url": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/api/v3/partner/report/review-response/feed?page=1",
+                "label": "1",
+                "page": 1,
+                "active": true
+            },
+            {
+                "url": null,
+                "label": "Next &raquo;",
+                "page": null,
+                "active": false
+            }
+        ],
+        "path": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/api/v3/partner/report/review-response/feed",
+        "per_page": 100,
+        "to": 20,
+        "total": 20
+    },
+    "avg_rating": 3.45,
+    "kpi_by_publisher": [
+        {
+            "review_site_id": 8,
+            "name": "Tripadvisor",
+            "total_reviews": 4,
+            "avg_rating": 4.5
+        },
+        {
+            "review_site_id": 44,
+            "name": "Google",
+            "total_reviews": 4,
+            "avg_rating": 3.75
+        },
+        {
+            "review_site_id": 84,
+            "name": "Grubhub",
+            "total_reviews": 4,
+            "avg_rating": 4.25
+        },
+        {
+            "review_site_id": 85,
+            "name": "DoorDash",
+            "total_reviews": 4,
+            "avg_rating": 2.25
+        },
+        {
+            "review_site_id": 86,
+            "name": "Uber Eats",
+            "total_reviews": 4,
+            "avg_rating": 2.5
+        }
+    ]
+}

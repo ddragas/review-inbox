@@ -1,0 +1,141 @@
+{
+    "data": [
+        {
+            "id": 920001,
+            "name": "Harbor Table Group",
+            "storeid": "San Diego",
+            "client_location_id": "harbor-littleitaly",
+            "account_name": "Harbor Table Group",
+            "store_name": "Harbor Table - Little Italy",
+            "full_address": "1840 India St (sample), San Diego, CA",
+            "address1": "1840 India St (sample)",
+            "address2": null,
+            "zip": "92101",
+            "plan_name": "Sandbox plan (all APIs)",
+            "activation_date": "2026-07-11 09:35:23",
+            "expiry_date": null,
+            "cancellation_date": null,
+            "sub_partner_name": null
+        },
+        {
+            "id": 920002,
+            "name": "Harbor Table Group",
+            "storeid": "San Diego",
+            "client_location_id": "harbor-northpark",
+            "account_name": "Harbor Table Group",
+            "store_name": "Harbor Table - North Park",
+            "full_address": "3017 University Ave (sample), San Diego, CA",
+            "address1": "3017 University Ave (sample)",
+            "address2": null,
+            "zip": "92104",
+            "plan_name": "Sandbox plan (all APIs)",
+            "activation_date": "2026-07-11 09:35:23",
+            "expiry_date": null,
+            "cancellation_date": null,
+            "sub_partner_name": null
+        },
+        {
+            "id": 920003,
+            "name": "Harbor Table Group",
+            "storeid": "La Jolla",
+            "client_location_id": "harbor-lajolla",
+            "account_name": "Harbor Table Group",
+            "store_name": "Harbor Table - La Jolla",
+            "full_address": "7720 Girard Ave (sample), La Jolla, CA",
+            "address1": "7720 Girard Ave (sample)",
+            "address2": null,
+            "zip": "92037",
+            "plan_name": "Sandbox plan (all APIs)",
+            "activation_date": "2026-07-11 09:35:23",
+            "expiry_date": null,
+            "cancellation_date": null,
+            "sub_partner_name": null
+        },
+        {
+            "id": 920004,
+            "name": "Harbor Table Group",
+            "storeid": "Encinitas",
+            "client_location_id": "harbor-encinitas",
+            "account_name": "Harbor Table Group",
+            "store_name": "Harbor Table - Encinitas",
+            "full_address": "640 S Coast Hwy 101 (sample), Encinitas, CA",
+            "address1": "640 S Coast Hwy 101 (sample)",
+            "address2": null,
+            "zip": "92024",
+            "plan_name": "Sandbox plan (all APIs)",
+            "activation_date": "2026-07-11 09:35:23",
+            "expiry_date": null,
+            "cancellation_date": null,
+            "sub_partner_name": null
+        },
+        {
+            "id": 920005,
+            "name": "Sunny Side Tacos",
+            "storeid": "Austin",
+            "client_location_id": "sunnyside-austin",
+            "account_name": "Sunny Side Tacos",
+            "store_name": "Sunny Side Tacos - East Austin",
+            "full_address": "1201 E 6th St (sample), Austin, TX",
+            "address1": "1201 E 6th St (sample)",
+            "address2": null,
+            "zip": "78702",
+            "plan_name": "Sandbox plan (all APIs)",
+            "activation_date": "2026-10-09 09:35:23",
+            "expiry_date": null,
+            "cancellation_date": null,
+            "sub_partner_name": null
+        },
+        {
+            "id": 985007,
+            "name": "Taco Town",
+            "storeid": "Austin",
+            "client_location_id": "",
+            "account_name": "Taco Town",
+            "store_name": "Taco Town - Main",
+            "full_address": "100 Congress Ave, Austin, TX",
+            "address1": "100 Congress Ave",
+            "address2": null,
+            "zip": "78701",
+            "plan_name": "Sandbox plan (all APIs)",
+            "activation_date": "2026-12-08 09:35:23",
+            "expiry_date": null,
+            "cancellation_date": null,
+            "sub_partner_name": null
+        }
+    ],
+    "links": {
+        "first": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/api/v3/partner/store/list?page=1",
+        "last": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/api/v3/partner/store/list?page=1",
+        "prev": null,
+        "next": null
+    },
+    "meta": {
+        "current_page": 1,
+        "from": 1,
+        "last_page": 1,
+        "links": [
+            {
+                "url": null,
+                "label": "&laquo; Previous",
+                "page": null,
+                "active": false
+            },
+            {
+                "url": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/api/v3/partner/store/list?page=1",
+                "label": "1",
+                "page": 1,
+                "active": true
+            },
+            {
+                "url": null,
+                "label": "Next &raquo;",
+                "page": null,
+                "active": false
+            }
+        ],
+        "path": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/api/v3/partner/store/list",
+        "per_page": 10,
+        "to": 6,
+        "total": 6
+    }
+}

@@ -1,0 +1,4 @@
+{
+    "message": "The selected response id is invalid.",
+    "errors": { "response_id": ["The selected response id is invalid."] }
+}

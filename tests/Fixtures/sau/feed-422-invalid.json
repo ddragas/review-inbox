@@ -1,0 +1,7 @@
+{
+    "message": "The selected status is invalid. (and 1 more error)",
+    "errors": {
+        "status": ["The selected status is invalid."],
+        "limit": ["The limit field must be between 1 and 100."]
+    }
+}

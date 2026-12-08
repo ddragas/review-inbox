@@ -1,0 +1,8 @@
+{
+    "message": "Replies can't include links.",
+    "status": "error",
+    "errors": {
+        "response": ["Replies can't include links."],
+        "reply_rule": { "code": "response_contains_link" }
+    }
+}

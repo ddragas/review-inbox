@@ -1,0 +1,6 @@
+{
+    "message": "The selected review does not belong to the given store.",
+    "errors": {
+        "review_id": ["The selected review does not belong to the given store."]
+    }
+}

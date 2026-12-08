@@ -1,0 +1,7 @@
+{
+    "message": "Limit reached for 'AI Responses': 50 of 50 units consumed this period.",
+    "status": "error",
+    "errors": {
+        "remaining": 0
+    }
+}

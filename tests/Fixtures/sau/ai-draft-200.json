@@ -1,0 +1,11 @@
+{
+    "data": {
+        "success": true,
+        "data": {
+            "response_text": "Paige, we're sorry we let you down. That's not the clam chowder we want anyone to get. Please email us at hello@harbor-table-group.example so we can make it right. Marco, GM",
+            "ai_review_response_id": 990036,
+            "remaining": 496,
+            "overage": false
+        }
+    }
+}

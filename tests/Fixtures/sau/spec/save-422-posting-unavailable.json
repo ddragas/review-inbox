@@ -1,0 +1,7 @@
+{
+    "message": "Posting is not available for this review site.",
+    "status": "error",
+    "errors": {
+        "posting": ["Posting is not available for this review site."]
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "message": "DoorDash allows one reply per review, and this review's reply has already been sent.",
+    "status": "error",
+    "errors": {
+        "response": [
+            "DoorDash allows one reply per review, and this review's reply has already been sent."
+        ],
+        "reply_rule": { "code": "reply_already_sent" }
+    }
+}

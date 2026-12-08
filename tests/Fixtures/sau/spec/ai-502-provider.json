@@ -1,0 +1,10 @@
+{
+    "message": "AI response provider returned an error.",
+    "status": "error",
+    "errors": {
+        "reference": {
+            "rd_request_id": null,
+            "rd_error_code": null
+        }
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "message": "DoorDash accepts replies for 7 days after the review. This review is older than that.",
+    "status": "error",
+    "errors": {
+        "response": [
+            "DoorDash accepts replies for 7 days after the review. This review is older than that."
+        ],
+        "reply_rule": { "code": "reply_window_closed" }
+    }
+}

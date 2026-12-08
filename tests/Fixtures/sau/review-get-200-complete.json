@@ -1,0 +1,68 @@
+{
+    "data": {
+        "id": 9600034,
+        "external_review_id": "sbx_doordash_9600034",
+        "review_url": null,
+        "created_at": "2026-12-08T10:35:33+00:00",
+        "updated_at": "2026-12-08T10:35:47+00:00",
+        "deleted_at": null,
+        "source_platform": "doordash",
+        "review": {
+            "id": 9600034,
+            "reviewer": "Paige F.",
+            "rating": 2,
+            "message": "Clam chowder lid popped off in the bag and half of it leaked onto the poke bowl. Bummer.",
+            "review_date": "2026-12-08T09:35:33.308000Z"
+        },
+        "reviewsite": {
+            "id": 85,
+            "name": "DoorDash",
+            "link": "https://www.doordash.com",
+            "review_site_logo": "https://sau-sandbox-preview.shout-about-us-sandbox-api.workers.dev/sandbox/logos/doordash.svg",
+            "review_site_color": "#FF3008",
+            "auth_type": "default",
+            "collection_supported": true,
+            "posting_enabled": true
+        },
+        "store": {
+            "id": 920001,
+            "name": "Harbor Table - Little Italy",
+            "slug": "harbor-table-little-italy",
+            "address": "1840 India St (sample), San Diego, CA"
+        },
+        "store_reviewsite": {
+            "id": 940002,
+            "url": "https://sample.doordash.example/harbor-table-little-italy",
+            "landing_page_url": "https://sample.doordash.example/harbor-table-little-italy/write-review",
+            "connection_status": "Connected",
+            "is_connected": true
+        },
+        "flag": [],
+        "plan": "",
+        "review_flag": null,
+        "is_flaggable": false,
+        "flag_status": "none",
+        "flag_details": null,
+        "response_capabilities": { "manual": true, "ai": true, "reason": null },
+        "reply_rules": {
+            "min_length": 0,
+            "max_length": 280,
+            "ai_max_length": 280,
+            "reply_window_days": 7,
+            "can_reply": false,
+            "can_delete": false,
+            "block_reason": "reply_already_sent"
+        },
+        "response": {
+            "id": 8800038,
+            "status": "complete",
+            "public_contents": "We are sorry about the spill, Paige. We have changed how we seal soups.",
+            "private_contents": null,
+            "response_date": "2026-12-08T09:35:47.955000Z",
+            "deleted": null
+        }
+    },
+    "checkUnamePass": 1,
+    "standalone_type": null,
+    "standalone_popup_message": ""
+}

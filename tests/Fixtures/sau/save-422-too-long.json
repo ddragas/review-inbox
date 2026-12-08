@@ -1,0 +1,10 @@
+{
+    "message": "Replies can be up to 280 characters. Your reply has 281.",
+    "status": "error",
+    "errors": {
+        "response": [
+            "Replies can be up to 280 characters. Your reply has 281."
+        ],
+        "reply_rule": { "code": "response_too_long" }
+    }
+}

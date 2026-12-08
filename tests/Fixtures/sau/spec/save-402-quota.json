@@ -1,0 +1,7 @@
+{
+    "status": "error",
+    "message": "Limit reached for 'Response Posting': 100 of 100 units consumed this period.",
+    "feature": "response_posting",
+    "remaining": 0,
+    "hard_stop": true
+}

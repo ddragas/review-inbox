@@ -1,0 +1,8 @@
+{
+    "message": "This DoorDash review has no text, so no AI draft can be written. Write the reply by hand.",
+    "errors": {
+        "review_id": [
+            "This DoorDash review has no text, so no AI draft can be written. Write the reply by hand."
+        ]
+    }
+}

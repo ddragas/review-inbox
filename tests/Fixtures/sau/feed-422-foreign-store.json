@@ -1,0 +1,8 @@
+{
+    "message": "The selected store id does not belong to your company hierarchy.",
+    "errors": {
+        "store_id": [
+            "The selected store id does not belong to your company hierarchy."
+        ]
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "data": {
+        "token": "sau_sandbox_forkline_REDACTED",
+        "user": {
+            "id": 990001,
+            "username": "developer@forkline.example",
+            "email": "developer@forkline.example",
+            "first_name": "Sandbox",
+            "last_name": "Developer",
+            "title": "Partner Admin",
+            "role": "Owner",
+            "total_location": 6
+        },
+        "company": {
+            "id": 900001,
+            "name": "Forkline (sample platform)",
+            "is_sub_partner": 0,
+            "company_industry": null
+        },
+        "white_label": {
+            "title": "Forkline",
+            "status": "inactive"
+        },
+        "plan": null,
+        "sandbox": {
+            "platform": "forkline",
+            "kind": "Restaurant ordering platform",
+            "note": "Sample data. Nothing here reaches a real review site, inbox or phone."
+        }
+    }
+}
