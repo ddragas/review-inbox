@@ -70,6 +70,10 @@
         "types:check": [
             "phpstan analyse"
         ],
+        "dusk": [
+            "Composer\\Config::disableProcessTimeout",
+            "@php artisan pest:dusk"
+        ],
         "test": [
             "@php artisan config:clear --ansi",
             "@lint:check",

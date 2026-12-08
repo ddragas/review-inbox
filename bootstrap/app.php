@@ -1,7 +1,11 @@
 <?php
 
+use App\Exceptions\Drafts\DraftException;
+use App\Exceptions\InboxExceptionRenderer;
+use App\Exceptions\Sau\SauException;
 use App\Http\Middleware\HandleAppearance;
 use App\Http\Middleware\HandleInertiaRequests;
+use App\Http\Middleware\SecurityHeaders;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
@@ -18,6 +22,7 @@ return Application::configure(basePath: dirname(__DIR__))
         $middleware->encryptCookies(except: ['appearance', 'sidebar_state']);
 
         $middleware->web(append: [
+            SecurityHeaders::class,
             HandleAppearance::class,
             HandleInertiaRequests::class,
             AddLinkHeadersForPreloadedAssets::class,
@@ -27,4 +32,8 @@ return Application::configure(basePath: dirname(__DIR__))
         $exceptions->shouldRenderJsonWhen(
             fn (Request $request) => $request->is('api/*') || $request->expectsJson(),
         );
+
+        $exceptions->render(fn (DraftException $exception, Request $request) => app(InboxExceptionRenderer::class)->draft($exception, $request));
+        $exceptions->render(fn (SauException $exception, Request $request) => app(InboxExceptionRenderer::class)->platform($exception, $request));
+        $exceptions->dontReport([DraftException::class, SauException::class]);
     })->create();

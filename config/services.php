@@ -35,4 +35,13 @@ return [
         ],
     ],
 
+    'sau' => [
+        'base_url' => env('SAU_BASE_URL'),
+        'key' => env('SAU_API_KEY'),
+        'store_id' => env('SAU_STORE_ID') === null ? null : (int) env('SAU_STORE_ID'),
+        'timeout' => (int) env('SAU_TIMEOUT', 15),
+        // Browser tests only: a class that stands in for the review platform (see .env.dusk.example).
+        'gateway' => env('SAU_GATEWAY'),
+    ],
+
 ];
