@@ -1,5 +1,7 @@
 # Review Inbox
 
+[![tests](https://github.com/ddragas/review-inbox/actions/workflows/tests.yml/badge.svg)](https://github.com/ddragas/review-inbox/actions/workflows/tests.yml)
+
 An inbox for the reviews of one restaurant location, built on the Shout About Us API v3 sandbox.
 A person lists the reviews, drafts a reply with AI or by hand, edits it, and posts it only after an
 explicit approval. Replies that a site's rules do not allow are stopped before they are sent, with
